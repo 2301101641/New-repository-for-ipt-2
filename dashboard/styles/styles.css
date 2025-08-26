@@ -1,0 +1,113 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: rgb(202, 212, 255);
+}
+
+/* Dashboard Layout */
+.dashboard{
+    display: flex;
+    height: 100vh;
+}
+
+/* Sidebar Layout */
+.sidebar{
+    width: 25%;
+    background-color: rgb(6, 41, 81);
+    color: white;
+    padding: 20px;
+}
+
+.sidebar .menu{
+    list-style: none;
+}
+
+.sidebar .menu li{
+    margin-bottom: 10px;
+}
+
+.sidebar .heads img{
+    width: 150px;
+    height: 150px;
+    margin-bottom: 10px;
+    align-items: center;
+    justify-content: center;
+    padding: 10px;
+}
+
+.sidebar .menu li a:hover{
+    background-color: rgb(5, 1, 17);
+}
+
+.sidebar .menu li a.active{
+    background-color: rgb(5, 1, 17);
+}
+
+.heads{
+    display: flex;
+    flex-direction: column;
+    font-size: 17px;
+    align-items: center;
+    justify-content: center;
+    padding: 10px;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+
+.sidebar .menu li a{
+    color: rgb(255, 255, 255);
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    padding: 10px;
+    border-radius: 5px;
+}
+
+.sidebar .menu li span{
+    margin-left: 15px;
+}
+
+/* Main Content Layout */
+.main-content{
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Top Bar Layout */
+.topbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+    background-color: rgb(11, 1, 50);
+    box-shadow: 0 2px 4px rgb(32, 32, 32);
+    color: white;
+}
+
+.topbar .search input{
+    padding: 10px;
+    border: 2px solid rgb(59, 59, 59);
+    border-radius: 5px;
+}
+
+.topbar .user-profile{
+    display: flex;
+    align-items: center;
+}
+
+.topbar .user-profile img{
+    margin-left: 10px;
+    border-radius: 50%;
+}
+
+/* Content Layout */
+.content{
+    flex: 1;
+    padding: 20px;
+    background-color: rgb(240, 251, 252);
+}
